@@ -1,246 +1,295 @@
-
 <div align="center">
 
-# Hi, I'm Kashmitha Madushan 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0284C7&height=190&section=header&text=Kashmitha%20Madushan&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Associate%20DevOps%20Engineer&descAlignY=60&descSize=20" width="100%" alt="Kashmitha Madushan — Associate DevOps Engineer" />
 
-### Associate DevOps Engineer | Cloud & DevSecOps Enthusiast
+### Cloud infrastructure. Automated delivery. Security by design.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=DevOps+%7C+DevSecOps+%7C+Cloud+Engineering;Automating+Infrastructure+%26+Deployments;Building+Secure+CI%2FCD+Pipelines;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Turning+manual+steps+into+reliable+automation;Building+with+AWS%2C+Azure+%26+Kubernetes;Exploring+DevSecOps+%26+Cloud+Engineering;Always+learning.+Always+building." alt="DevOps, cloud engineering, and automation" />
 
 <br/>
 
-<a href="https://www.kashmitha.dev">
-  <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/kashmitha-madushan-362822339/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:kashmithamadushan@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/Kashmitha">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<a href="https://www.kashmitha.dev"><img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/kashmitha-madushan-362822339/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:kashmithamadushan@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://x.com/KashmithaMad"><img src="https://img.shields.io/badge/Follow-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Kashmitha&label=Profile%20Views&color=0ea5e9&style=flat" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Kashmitha&label=PROFILE+VIEWS&color=0284c7&style=flat-square" alt="Profile views" />
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+## 👋 Behind the terminal
 
-I'm an **Associate DevOps Engineer at PortCity BPO**, passionate about cloud infrastructure, automation, DevSecOps, and modern software delivery.
+I'm **Kashmitha**, an **Associate DevOps Engineer at PortCity BPO**, building practical experience in cloud infrastructure, automation, and secure software delivery.
 
-I focus on building practical solutions that make infrastructure more reliable, deployments more repeatable, and security an integral part of the development lifecycle.
+I enjoy connecting the pieces between application code and reliable infrastructure—from containerising services to automating deployments and understanding what happens after they go live.
 
-- ☁️ **Cloud Engineering:** Exploring scalable infrastructure on AWS and Azure.
-- ⚙️ **DevOps & Automation:** Working with Terraform, Ansible, Docker, Kubernetes, and CI/CD pipelines.
-- 🔐 **DevSecOps:** Learning and implementing security scanning, secrets management, and secure delivery practices.
-- 📊 **Observability:** Exploring monitoring, logging, and alerting with tools such as Prometheus and Grafana.
-- 💻 **Software Development:** Experience building applications with C#, ASP.NET Core, and React.
-- 🎮 **Game Development:** Interested in creating interactive experiences with Unity and C#.
+- ☁️ Working with **AWS and Azure** for cloud infrastructure.
+- ⚙️ Automating provisioning and configuration with **Terraform and Ansible**.
+- 🐳 Building and deploying containerised applications with **Docker and Kubernetes**.
+- 🔐 Exploring **DevSecOps**, secrets management, and vulnerability scanning.
+- 📊 Working with **Prometheus and Grafana** to understand system health.
+- 💻 Bringing a development background in **C#, ASP.NET Core, and React**.
+- 🎮 Exploring game development with **Unity and C#**.
 
-> **My engineering philosophy:** Automate repetitive work, build reliable systems, and integrate security from the beginning.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### ☁️ Cloud & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible,linux&theme=dark" alt="Cloud and infrastructure technologies"/>
-</p>
-
-### 🐳 Containers & Orchestration
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx&theme=dark" alt="Container technologies"/>
-</p>
-
-### 🚀 CI/CD & Version Control
-
-<p>
-  <img src="https://skillicons.dev/icons?i=githubactions,github,git,gitlab&theme=dark" alt="CI/CD and version control tools"/>
-</p>
-
-### 🔐 Security & Observability
-
-<p>
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white" alt="Trivy"/>
-  <img src="https://img.shields.io/badge/Vault-000000?style=for-the-badge&logo=vault&logoColor=white" alt="Vault"/>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
-</p>
-
-### 💻 Programming & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,js,html,css,postgres,unity,visualstudio,vscode&theme=dark" alt="Programming and development technologies"/>
-</p>
-
----
-
-## 🚀 Featured DevOps Projects
-
-A collection of hands-on projects focused on infrastructure automation, secure delivery, cloud engineering, and operational reliability.
-
-### ☁️ 01 — GemOps | Cloud-Native DevSecOps
-
-<a href="https://github.com/Kashmitha/gemops-project">
-  <img src="gemops.svg" alt="GemOps" height="45"/>
-</a>
-
-An AWS-based cloud infrastructure and Kubernetes deployment project focused on automating infrastructure provisioning, application delivery, observability, and security.
-
-**Key areas:**
-- Infrastructure provisioning with Terraform and AWS EKS.
-- Kubernetes application deployment using Helm.
-- CI/CD automation with GitHub Actions.
-- Monitoring and observability with Prometheus and Grafana.
-- Secrets management and container vulnerability scanning.
-
-**Tech Stack:**
-
-`AWS` `EKS` `Terraform` `Kubernetes` `Helm` `GitHub Actions` `Prometheus` `Grafana` `Vault` `Trivy`
-
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kashmitha/gemops-project)
+> **My approach:** Automate repetitive work, make changes repeatable, and build security into the delivery process.
 
 <br/>
 
-### 🌐 02 — Azure Infrastructure with Terraform
+## ⚡ Engineering toolkit
 
-<a href="https://github.com/Kashmitha/devops-project-2-azure-terraform">
-  <img src="azure-terraform.svg" alt="Azure Terraform" height="45"/>
-</a>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An infrastructure-as-code project focused on deploying and managing Azure resources through modular Terraform configurations.
+### ☁️ Cloud & infrastructure
 
-**Key areas:**
-- Modular Terraform infrastructure design.
-- Azure virtual networking and Linux VM provisioning.
-- Remote Terraform state management.
-- Automated Terraform plan and apply workflows using GitHub Actions.
+<img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible,linux&theme=dark&perline=5" alt="AWS, Azure, Terraform, Ansible, Linux" />
 
-**Tech Stack:**
+**AWS · Azure · Terraform · Ansible · Linux**
 
-`Microsoft Azure` `Terraform` `GitHub Actions` `Linux` `IaC`
+Infrastructure provisioning, configuration management, and cloud foundations.
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kashmitha/devops-project-2-azure-terraform)
+</td>
+<td width="50%" valign="top">
+
+### 🐳 Containers & delivery
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions,git&theme=dark&perline=5" alt="Docker, Kubernetes, Nginx, GitHub Actions, Git" />
+
+**Docker · Kubernetes · Nginx · GitHub Actions · Git**
+
+Container workflows, application deployments, and CI/CD automation.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 Security & observability
+
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" alt="Prometheus and Grafana" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white" alt="Trivy" />
+<img src="https://img.shields.io/badge/Vault-0F172A?style=flat-square&logo=vault&logoColor=white" alt="Vault" />
+
+**Prometheus · Grafana · Trivy · Vault**
+
+Metrics, dashboards, container scanning, and secrets management.
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Development
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,react,js,postgres,unity&theme=dark&perline=6" alt="C#, .NET, React, JavaScript, PostgreSQL, Unity" />
+
+**C# · ASP.NET Core · React · JavaScript · PostgreSQL · Unity**
+
+Application development experience that informs how I build and operate systems.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-### 🔐 03 — Ansible Server Hardening & Automation
+## 🚀 Selected projects
 
-<a href="https://github.com/Kashmitha/devops-project-3">
-  <img src="ansible-hardening.svg" alt="Ansible Server Hardening" height="45"/>
-</a>
+Hands-on projects exploring infrastructure automation, cloud deployments, and operational reliability.
 
-A configuration management and server hardening project focused on automating secure Linux server configuration using Ansible.
+### 01 / GemOps
+#### Cloud-native infrastructure & DevSecOps on AWS
 
-**Key areas:**
-- Role-based configuration management with Ansible.
-- SSH hardening and firewall configuration.
-- Fail2ban setup for additional server protection.
-- Nginx and Docker configuration.
-- CI validation through linting and syntax checks.
+An AWS-based project connecting infrastructure provisioning, Kubernetes deployments, CI/CD, observability, and security tooling.
 
-**Tech Stack:**
+- **Provision:** Build AWS EKS infrastructure with Terraform.
+- **Deliver:** Automate application delivery with GitHub Actions and Helm.
+- **Observe:** Monitor workloads with Prometheus and Grafana.
+- **Secure:** Explore secrets management with Vault and container scanning with Trivy.
 
-`Ansible` `Azure` `Linux` `Nginx` `Docker` `GitHub Actions`
+<p>
+<img src="https://img.shields.io/badge/AWS-0F172A?style=flat-square" alt="AWS" />
+<img src="https://img.shields.io/badge/EKS-0F172A?style=flat-square" alt="EKS" />
+<img src="https://img.shields.io/badge/Terraform-0F172A?style=flat-square" alt="Terraform" />
+<img src="https://img.shields.io/badge/Kubernetes-0F172A?style=flat-square" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Helm-0F172A?style=flat-square" alt="Helm" />
+<img src="https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square" alt="GitHub Actions" />
+</p>
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kashmitha/devops-project-3)
+<a href="https://github.com/Kashmitha/gemops-project"><img src="https://img.shields.io/badge/Explore_GemOps-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Explore GemOps repository" /></a>
 
-<br/>
+<br/><br/>
+
+### 02 / Azure Infrastructure
+#### Repeatable cloud provisioning with Terraform
+
+An infrastructure-as-code project for deploying and managing Azure resources through modular Terraform configurations.
+
+- **Structure:** Organise infrastructure into reusable Terraform modules.
+- **Provision:** Configure Azure networking and Linux virtual machines.
+- **Manage:** Use remote state to support infrastructure workflows.
+- **Automate:** Run Terraform plan and apply workflows through GitHub Actions.
+
+<p>
+<img src="https://img.shields.io/badge/Azure-0F172A?style=flat-square" alt="Azure" />
+<img src="https://img.shields.io/badge/Terraform-0F172A?style=flat-square" alt="Terraform" />
+<img src="https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square" alt="Linux" />
+<img src="https://img.shields.io/badge/Infrastructure_as_Code-0F172A?style=flat-square" alt="Infrastructure as Code" />
+</p>
+
+<a href="https://github.com/Kashmitha/devops-project-2-azure-terraform"><img src="https://img.shields.io/badge/Explore_Azure_Infrastructure-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Explore Azure Terraform repository" /></a>
+
+<br/><br/>
+
+### 03 / Ansible Automation
+#### Linux server configuration & hardening
+
+A configuration management project that brings repeatable setup and security practices to Linux servers.
+
+- **Configure:** Organise server setup through reusable Ansible roles.
+- **Harden:** Configure SSH, firewall rules, and Fail2ban.
+- **Deploy:** Automate Docker and Nginx configuration.
+- **Validate:** Check configurations through linting and syntax validation.
+
+<p>
+<img src="https://img.shields.io/badge/Ansible-0F172A?style=flat-square" alt="Ansible" />
+<img src="https://img.shields.io/badge/Azure-0F172A?style=flat-square" alt="Azure" />
+<img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square" alt="Linux" />
+<img src="https://img.shields.io/badge/Nginx-0F172A?style=flat-square" alt="Nginx" />
+<img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square" alt="GitHub Actions" />
+</p>
+
+<a href="https://github.com/Kashmitha/devops-project-3"><img src="https://img.shields.io/badge/Explore_Ansible_Automation-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Explore Ansible automation repository" /></a>
+
+<br/><br/>
 
 <div align="center">
 
-<a href="https://github.com/Kashmitha?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_All_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-</a>
+<a href="https://github.com/Kashmitha?tab=repositories"><img src="https://img.shields.io/badge/View_All_Repositories-334155?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
 
 </div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kashmitha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashmitha&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kashmitha&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+## 🎓 Learning & certificates
+
+Building stronger foundations through hands-on learning. Here are three completed **Boot.dev courses**.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+### ☁️ Learn AWS
+
+<a href="https://www.boot.dev/certificates/d2bee9b7-f52d-409e-a604-08e46a336126">
+<img src="https://api.boot.dev/v1/static/certificate/d2bee9b7-f52d-409e-a604-08e46a336126" width="100%" alt="Boot.dev Learn AWS course completion certificate" />
+</a>
+
+**Cloud foundations**
+
+<a href="https://www.boot.dev/certificates/d2bee9b7-f52d-409e-a604-08e46a336126">View certificate ↗</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🐧 Learn Linux
+
+<a href="https://www.boot.dev/certificates/20732558-3b28-48ac-9bb4-c0e8dc070605">
+<img src="https://api.boot.dev/v1/static/certificate/20732558-3b28-48ac-9bb4-c0e8dc070605" width="100%" alt="Boot.dev Learn Linux course completion certificate" />
+</a>
+
+**Linux foundations**
+
+<a href="https://www.boot.dev/certificates/20732558-3b28-48ac-9bb4-c0e8dc070605">View certificate ↗</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🐳 Learn Docker
+
+<a href="https://www.boot.dev/certificates/ae00d1c3-1f96-4498-bf9f-efb2c2a50214">
+<img src="https://api.boot.dev/v1/static/certificate/ae00d1c3-1f96-4498-bf9f-efb2c2a50214" width="100%" alt="Boot.dev Learn Docker course completion certificate" />
+</a>
+
+**Container foundations**
+
+<a href="https://www.boot.dev/certificates/ae00d1c3-1f96-4498-bf9f-efb2c2a50214">View certificate ↗</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🎯 What I'm building towards
+
+| Focus | What I'm exploring |
+| :--- | :--- |
+| ☁️ **Cloud engineering** | Reliable infrastructure patterns across AWS and Azure |
+| ⚙️ **Infrastructure automation** | Reusable Terraform modules and Ansible roles |
+| 🐳 **Kubernetes operations** | Deployments, workload health, and troubleshooting |
+| 🔐 **Secure delivery** | Pipeline checks, vulnerability scanning, and secrets management |
+| 📊 **Operational visibility** | Useful metrics, dashboards, logging, and alerts |
+
+<br/>
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kashmitha&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&border_radius=12" alt="Kashmitha's GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashmitha&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1&border_radius=12&langs_count=8" alt="Most used languages across public repositories" />
 
 </div>
 
----
+<br/>
 
-## 🧩 LeetCode & Problem Solving
+<details>
+<summary><b>🧩 Beyond infrastructure — problem solving</b></summary>
+
+<br/>
+
+I also practise coding and problem solving on LeetCode.
 
 <div align="center">
 
 <a href="https://leetcode.com/Kashmitha/">
-  <img src="https://leetcard.jacoblin.cool/Kashmitha?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/>
+<img src="https://leetcard.jacoblin.cool/Kashmitha?theme=dark&font=Fira%20Code&ext=heatmap" alt="Kashmitha's LeetCode statistics" />
 </a>
 
 </div>
 
----
+</details>
 
-## 🎯 Current Focus
-
-```text
-Cloud Infrastructure    ██████████  AWS & Azure
-Infrastructure as Code  ██████████  Terraform & Ansible
-Container Orchestration ██████████  Docker & Kubernetes
-CI/CD Automation        ██████████  GitHub Actions
-DevSecOps               ██████████  Secure Delivery
-Observability           ██████████  Prometheus & Grafana
-```
-
-**Areas I'm actively exploring:**
-
-- Cloud infrastructure architecture and automation.
-- Secure, production-oriented CI/CD workflows.
-- Kubernetes deployment and operational practices.
-- Infrastructure security and secrets management.
-- Monitoring, reliability, and troubleshooting.
+<br/>
 
 ---
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with engineers, developers, and technology enthusiasts to exchange knowledge, discuss projects, and learn from real-world engineering challenges.
 
 <div align="center">
 
-<a href="https://www.kashmitha.dev">
-  <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/kashmitha-madushan-362822339/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/Kashmitha">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://x.com/KashmithaMad">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-<a href="mailto:kashmithamadushan@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+## 🤝 Let's build something useful
+
+Interested in **DevOps, DevSecOps, cloud engineering, or software development?**  
+Let's connect, share ideas, and learn from what we're building.
+
+<br/>
+
+<a href="https://www.kashmitha.dev"><img src="https://img.shields.io/badge/Visit_My_Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" /></a>
+<a href="https://www.linkedin.com/in/kashmitha-madushan-362822339/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="mailto:kashmithamadushan@gmail.com"><img src="https://img.shields.io/badge/Get_in_Touch-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 
 <br/><br/>
 
-**Open to conversations about DevOps, DevSecOps, Cloud Engineering, and Software Development.**
+<sub>Keep learning. Build with purpose. Improve with every iteration.</sub>
 
-<sub>Made with ❤️ and a passion for building better systems.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0284C7&height=100&section=footer" width="100%" alt="" />
 
 </div>
